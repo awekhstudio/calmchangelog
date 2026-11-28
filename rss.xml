@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Harbor Updates — Releases</title>
+    <link>https://awekhstudio.github.io/calmchangelog/</link>
+    <description>Release notes and security updates for Harbor Sync.</description>
+    <language>en</language>
+    <item>
+      <title>v2.4.0 — Selective folder sync &amp; lower background CPU</title>
+      <link>https://awekhstudio.github.io/calmchangelog/#v2-4-0</link>
+      <guid>https://awekhstudio.github.io/calmchangelog/#v2-4-0</guid>
+      <pubDate>Wed, 22 Jul 2026 09:00:00 +0700</pubDate>
+      <description>Introduces .harborignore presets, dry-run summaries, and reduced watcher memory.</description>
+    </item>
+  </channel>
+</rss>

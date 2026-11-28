@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440">
+  <rect width="1200" height="440" fill="#ece8de"/>
+  <g stroke="#d5d1c6" stroke-width="1.5">
+    <line x1="120" y1="0" x2="120" y2="440"/>
+    <line x1="400" y1="0" x2="400" y2="440"/>
+    <line x1="680" y1="0" x2="680" y2="440"/>
+    <line x1="960" y1="0" x2="960" y2="440"/>
+    <line x1="0" y1="220" x2="1200" y2="220"/>
+  </g>
+  <line x1="160" y1="220" x2="1040" y2="220" stroke="#385243" stroke-width="4"/>
+  <g font-family="ui-monospace, monospace" text-anchor="middle">
+    <circle cx="220" cy="220" r="14" fill="#fdfcf9" stroke="#385243" stroke-width="4"/>
+    <rect x="148" y="102" width="144" height="76" rx="10" fill="#fdfcf9" stroke="#d5d1c6" stroke-width="2"/>
+    <text x="220" y="136" font-size="18" font-weight="700" fill="#1d201e">v2.2.0</text>
+    <text x="220" y="160" font-size="13" fill="#5d615c">Delta sync</text>
+
+    <circle cx="480" cy="220" r="14" fill="#fdfcf9" stroke="#385243" stroke-width="4"/>
+    <rect x="408" y="262" width="144" height="76" rx="10" fill="#fdfcf9" stroke="#d5d1c6" stroke-width="2"/>
+    <text x="480" y="296" font-size="18" font-weight="700" fill="#1d201e">v2.3.0</text>
+    <text x="480" y="320" font-size="13" fill="#5d615c">Key rotation</text>
+
+    <circle cx="740" cy="220" r="14" fill="#fdfcf9" stroke="#385243" stroke-width="4"/>
+    <rect x="668" y="102" width="144" height="76" rx="10" fill="#fdfcf9" stroke="#d5d1c6" stroke-width="2"/>
+    <text x="740" y="136" font-size="18" font-weight="700" fill="#1d201e">v2.3.2</text>
+    <text x="740" y="160" font-size="13" fill="#5d615c">Patch fixes</text>
+
+    <circle cx="990" cy="220" r="18" fill="#385243"/>
+    <rect x="910" y="262" width="160" height="82" rx="10" fill="#385243"/>
+    <text x="990" y="298" font-size="20" font-weight="700" fill="#fdfcf9">v2.4.0</text>
+    <text x="990" y="324" font-size="13" fill="#e6ece7">Current release</text>
+  </g>
+</svg>

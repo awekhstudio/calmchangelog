@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor Updates — Changelog &amp; Public Roadmap</title>
+  <meta name="description" content="Release notes, security patches, and public roadmap for Harbor Sync, a fictional local-first sync tool.">
+  <meta name="theme-color" content="#f6f4ee">
+  <link rel="canonical" href="https://awekhstudio.github.io/calmchangelog/">
+  <meta property="og:title" content="Harbor Updates — Changelog &amp; Public Roadmap">
+  <meta property="og:description" content="Release notes, security patches, and public roadmap for Harbor Sync.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://awekhstudio.github.io/calmchangelog/">
+  <meta property="og:image" content="https://awekhstudio.github.io/calmchangelog/assets/images/release-timeline.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Harbor Updates RSS Feed" href="rss.xml">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-heading">Skip to releases</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a class="brand" href="#top" aria-label="Harbor Updates home">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          Harbor<span>Updates</span>
+        </a>
+        <span class="version-pill">v2.4.0</span>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary" data-navigation>
+        <ul>
+          <li><a href="#releases">Releases</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#policy">Policy</a></li>
+          <li><a href="rss.xml">RSS</a></li>
+          <li><button class="button button-small" type="button" data-print>Print Changelog</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="eyebrow">Release notes &amp; roadmap · Placeholder product</p>
+          <h1 id="main-heading" tabindex="-1">What shipped, what changed, and what is next.</h1>
+          <p class="lead">Public release history for Harbor Sync, a fictional desktop file-sync utility. Follow every release calmly through this timeline or via RSS.</p>
+          <p class="hero-meta">
+            <span>Latest: v2.4.0 (July 2026)</span>
+            <span>Monthly minor cadence</span>
+            <span>Semantic Versioning 2.0.0</span>
+          </p>
+        </div>
+
+        <figure class="timeline-figure">
+          <img src="assets/images/release-timeline.svg" width="1200" height="440" fetchpriority="high" alt="Horizontal release timeline showing Harbor Sync milestones from v2.2.0 through v2.4.0">
+          <figcaption>Figure 1: Recent Harbor Sync release stream (fictional placeholder product data).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="releases" class="section" tabindex="-1" aria-labelledby="releases-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">01 · Release Timeline</p>
+          <h2 id="releases-heading">Published releases</h2>
+        </div>
+
+        <search aria-label="Filter releases">
+          <div class="filter-bar">
+            <div class="search-field">
+              <label for="release-search">Filter by version, feature, or keyword</label>
+              <input id="release-search" type="search" placeholder="Try v2.4.0, sync, token, or fix...">
+            </div>
+            <div class="tag-filters" role="group" aria-label="Filter by change category">
+              <button class="filter-chip" type="button" data-tag-filter="all" aria-pressed="true">All</button>
+              <button class="filter-chip" type="button" data-tag-filter="added" aria-pressed="false">Added</button>
+              <button class="filter-chip" type="button" data-tag-filter="improved" aria-pressed="false">Improved</button>
+              <button class="filter-chip" type="button" data-tag-filter="fixed" aria-pressed="false">Fixed</button>
+              <button class="filter-chip" type="button" data-tag-filter="security" aria-pressed="false">Security</button>
+            </div>
+          </div>
+        </search>
+
+        <p id="release-filter-status" class="filter-status" aria-live="polite">Showing 5 of 5 releases.</p>
+        <p id="release-copy-feedback" class="live-feedback" aria-live="polite"></p>
+
+        <div class="releases-list">
+          <article class="release-entry" id="v2-4-0" data-tags="added improved">
+            <div class="release-meta">
+              <p class="release-version">v2.4.0</p>
+              <time datetime="2026-07-22">July 22, 2026</time>
+              <div class="change-badges">
+                <span class="tag-badge tag-badge--added">Added</span>
+                <span class="tag-badge">Improved</span>
+              </div>
+            </div>
+            <div class="release-body">
+              <h3>Selective folder sync &amp; lower background CPU</h3>
+              <p>Introduces per-folder ignore presets and cuts idle file-watcher memory usage in half on macOS and Linux.</p>
+              <ul class="change-list">
+                <li><span class="tag-badge tag-badge--added">Added</span><span>Per-workspace <code>.harborignore</code> templates for build artifacts and temporary caches.</span></li>
+                <li><span class="tag-badge tag-badge--added">Added</span><span>Dry-run summary flag (<code>harbor push --dry-run</code>) before transferring large directories.</span></li>
+                <li><span class="tag-badge">Improved</span><span>Debounced file-system events reduce battery draw by ~38% during active builds.</span></li>
+              </ul>
+
+              <figure class="code-figure">
+                <div class="code-header">
+                  <figcaption id="code-upgrade-240">Upgrade via CLI</figcaption>
+                  <button class="copy-button" type="button" data-copy-code>Copy</button>
+                </div>
+                <pre role="region" aria-labelledby="code-upgrade-240" tabindex="0"><code>harbor self-update --to 2.4.0
+harbor doctor --verify</code></pre>
+              </figure>
+
+              <details class="migration-notes">
+                <summary>Migration notes for v2.4.0</summary>
+                <p>Existing workspaces upgrade automatically on first run. No configuration key renames are required from v2.3.x.</p>
+              </details>
+
+              <div class="release-actions">
+                <button class="button button-secondary button-small" type="button" data-copy-release="v2-4-0">Copy link to v2.4.0</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="release-entry" id="v2-3-2" data-tags="fixed security">
+            <div class="release-meta">
+              <p class="release-version">v2.3.2</p>
+              <time datetime="2026-06-30">June 30, 2026</time>
+              <div class="change-badges">
+                <span class="tag-badge tag-badge--security">Security</span>
+                <span class="tag-badge">Fixed</span>
+              </div>
+            </div>
+            <div class="release-body">
+              <h3>Token redaction in verbose logs &amp; symlink fix</h3>
+              <p>Maintenance release addressing edge cases in symlink traversal and log output sanitization.</p>
+              <ul class="change-list">
+                <li><span class="tag-badge tag-badge--security">Security</span><span>Sanitizes bearer headers automatically when <code>--verbose</code> logging is enabled.</span></li>
+                <li><span class="tag-badge">Fixed</span><span>Prevents duplicate conflict copies when renaming case-only filenames on Windows.</span></li>
+              </ul>
+              <div class="release-actions">
+                <button class="button button-secondary button-small" type="button" data-copy-release="v2-3-2">Copy link to v2.3.2</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="release-entry" id="v2-3-0" data-tags="added improved fixed">
+            <div class="release-meta">
+              <p class="release-version">v2.3.0</p>
+              <time datetime="2026-05-19">May 19, 2026</time>
+              <div class="change-badges">
+                <span class="tag-badge tag-badge--added">Added</span>
+                <span class="tag-badge">Improved</span>
+                <span class="tag-badge">Fixed</span>
+              </div>
+            </div>
+            <div class="release-body">
+              <h3>Zero-downtime encryption key rotation</h3>
+              <p>Teams can rotate workspace encryption keys without re-uploading untouched archive chunks.</p>
+              <ul class="change-list">
+                <li><span class="tag-badge tag-badge--added">Added</span><span><code>harbor keys rotate</code> re-wraps chunk manifests in place.</span></li>
+                <li><span class="tag-badge">Improved</span><span>Cleaner progress formatting in narrow terminal windows.</span></li>
+                <li><span class="tag-badge">Fixed</span><span>Resolved timeout when resuming paused uploads over unstable Wi-Fi.</span></li>
+              </ul>
+              <div class="release-actions">
+                <button class="button button-secondary button-small" type="button" data-copy-release="v2-3-0">Copy link to v2.3.0</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="release-entry" id="v2-2-0" data-tags="added improved">
+            <div class="release-meta">
+              <p class="release-version">v2.2.0</p>
+              <time datetime="2026-04-08">April 8, 2026</time>
+              <div class="change-badges">
+                <span class="tag-badge tag-badge--added">Added</span>
+                <span class="tag-badge">Improved</span>
+              </div>
+            </div>
+            <div class="release-body">
+              <h3>Delta chunk compression</h3>
+              <p>Binary diffs now transfer only modified 64 KB blocks for large SQLite and design files.</p>
+              <ul class="change-list">
+                <li><span class="tag-badge tag-badge--added">Added</span><span>Content-defined chunking reduces repeat transfer size by up to 74%.</span></li>
+                <li><span class="tag-badge">Improved</span><span>Status tray icon respects high-contrast system themes.</span></li>
+              </ul>
+              <div class="release-actions">
+                <button class="button button-secondary button-small" type="button" data-copy-release="v2-2-0">Copy link to v2.2.0</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="release-entry" id="v2-1-0" data-tags="fixed">
+            <div class="release-meta">
+              <p class="release-version">v2.1.0</p>
+              <time datetime="2026-02-24">February 24, 2026</time>
+              <div class="change-badges">
+                <span class="tag-badge">Fixed</span>
+              </div>
+            </div>
+            <div class="release-body">
+              <h3>Offline queue reliability &amp; proxy detection</h3>
+              <p>Improves recovery when laptops wake from sleep inside corporate proxy networks.</p>
+              <ul class="change-list">
+                <li><span class="tag-badge">Fixed</span><span>Rebuilds stale local lockfiles cleanly after unexpected shutdowns.</span></li>
+                <li><span class="tag-badge">Fixed</span><span>Honors standard <code>HTTPS_PROXY</code> environment variables across platforms.</span></li>
+              </ul>
+              <div class="release-actions">
+                <button class="button button-secondary button-small" type="button" data-copy-release="v2-1-0">Copy link to v2.1.0</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p id="releases-empty" class="empty-state" hidden>No releases match that filter. Clear the search box or select <strong>All</strong>.</p>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section section-tinted" tabindex="-1" aria-labelledby="roadmap-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">02 · Public Roadmap</p>
+          <h2 id="roadmap-heading">What we are focusing on next</h2>
+          <p class="section-subcopy">Lightweight horizon planning without rigid dates or overpromising.</p>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-col">
+            <p class="eyebrow">Now · In Progress</p>
+            <h3>Current cycle</h3>
+            <ul>
+              <li><strong>Read-only share links</strong><span>Time-boxed browser previews for single snapshots.</span></li>
+              <li><strong>Windows ARM64 builds</strong><span>Native signed installers for Snapdragon laptops.</span></li>
+            </ul>
+          </article>
+
+          <article class="roadmap-col">
+            <p class="eyebrow">Next · Planned</p>
+            <h3>Upcoming</h3>
+            <ul>
+              <li><strong>Bandwidth scheduler</strong><span>Automatic upload caps during work hours.</span></li>
+              <li><strong>Conflict diff viewer</strong><span>Side-by-side text inspection before merging versions.</span></li>
+            </ul>
+          </article>
+
+          <article class="roadmap-col">
+            <p class="eyebrow">Later · Exploring</p>
+            <h3>Under study</h3>
+            <ul>
+              <li><strong>LAN peer discovery</strong><span>Sync laptops on the same office Wi-Fi without touching WAN.</span></li>
+              <li><strong>Audit export JSON</strong><span>Monthly compliance summary for small teams.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="policy" class="section" tabindex="-1" aria-labelledby="policy-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">03 · Versioning Policy &amp; RSS</p>
+          <h2 id="policy-heading">How releases are numbered</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Harbor Sync Semantic Versioning schedule</caption>
+            <thead>
+              <tr>
+                <th scope="col">Segment</th>
+                <th scope="col">Example</th>
+                <th scope="col">Compatibility guarantee</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Major</th>
+                <td><code>v2.0.0</code></td>
+                <td>Breaking CLI or vault format changes with guided migration tool.</td>
+              </tr>
+              <tr>
+                <th scope="row">Minor</th>
+                <td><code>v2.4.0</code></td>
+                <td>New features and performance improvements, backwards-compatible.</td>
+              </tr>
+              <tr>
+                <th scope="row">Patch</th>
+                <td><code>v2.3.2</code></td>
+                <td>Bug fixes and security updates with zero config changes.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="subscribe-strip">
+          <div>
+            <p class="eyebrow">Release feed</p>
+            <h3>Follow updates via RSS</h3>
+            <p>Every tagged release is published to the static RSS feed. Add it to your reader to skip marketing emails.</p>
+          </div>
+          <a class="button" href="rss.xml">Open RSS feed</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">&copy; <span data-current-year>2026</span> Harbor Updates · Placeholder changelog demo</p>
+      <div class="footer-links">
+        <span>CalmChangelog v1.0.0</span>
+        <a href="LICENSE">MIT License</a>
+        <a href="https://github.com/awekhstudio/calmchangelog">GitHub</a>
+        <span>Made by <a href="https://ast.web.id">@awekhstudio</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
