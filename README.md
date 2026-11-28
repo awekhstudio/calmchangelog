@@ -2,6 +2,8 @@
 
 > A calm and minimal one-page HTML changelog, release notes, and public roadmap template.
 
+![CalmChangelog cover](preview/calmchangelog-cover.png)
+
 [Live Demo](https://awekhstudio.github.io/calmchangelog/) · [Repository](https://github.com/awekhstudio/calmchangelog)
 
 ## Overview
@@ -16,6 +18,12 @@ The included demo documents **Harbor Updates** for a fictional file-sync tool. R
 - Instant search and category filtering (`Added`, `Improved`, `Fixed`, `Security`) with polite `aria-live` status
 - Copyable CLI snippets, migration `<details>`, per-version permalink copy buttons, and `rss.xml`
 - Clean A4 `@media print` stylesheet and Print Changelog action
+
+## Preview
+
+| Desktop | Mobile |
+| --- | --- |
+| ![CalmChangelog desktop preview](preview/calmchangelog-desktop.png) | ![CalmChangelog mobile preview](preview/calmchangelog-mobile.png) |
 
 ## Getting Started
 
